@@ -1,0 +1,8 @@
+apache-airflow==2.8.4
+pandas==2.2.2
+pyspark==3.5.1
+snowflake-sqlalchemy==1.6.1
+snowflake-connector-python==3.10.0
+scikit-learn==1.4.2
+numpy==1.26.4
+sqlalchemy==2.0.30
